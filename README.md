@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hey, I'm Pitt 👋
 
-<!--
-**Leaguesss/Leaguesss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build things, break things, and occasionally figure out why they broke.
 
-Here are some ideas to get you started:
+💻 Developer · 🛠️ Builder · 🧠 Always learning · 🖥️ Tech Support 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m interested in SOC analyst, GRC Analyst, and making ideas turn into useful softwares.
+
+🚀 What I'm up to
+Building & experimenting
+Learning new technologies
+Turning random ideas into projects
+Probably learning cybersecurity right now
